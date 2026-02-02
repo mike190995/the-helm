@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Environment Variables & Secrets
+.env
+.env.*
+*.json
+!package.json
+!tsconfig.json
+service-account.json
+
+# Temporary Files
+TMP/
+Temp/
+*.log
+*.tmp
+*.bak
+
+# Testing & Output
+.pytest_cache/
+htmlcov/
+*.xml
+*_out.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project Specific
+agency-os-backend/generated_estimates/
+agency-os-backend/TMP/
